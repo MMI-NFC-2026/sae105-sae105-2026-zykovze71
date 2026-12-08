@@ -1,14 +1,18 @@
 # SAÉ 105 — Produire un site web
 
 <!-- kit:debut -->
-*Ce bloc est rempli par l’enseignant avant le début de la SAÉ.*
+**Kit n° 27** · client « Les Semelles du Lomont » · charte « Minimal technique »
+
+- **Ton défi** : motifs et dégradés en CSS pur — fond quadrillé, titre en dégradé (repeating-linear-gradient, background-clip: text).
+- **Ta maquette** : https://www.figma.com/design/ecSinUoQdTnPsiRmMKBslF
+- **Dans ce dépôt** : `CONTENU.md` (les textes des sept pages), `medias/` (les photos), `CREDITS.md` (les crédits à reprendre dans les mentions légales).
 <!-- kit:fin -->
 
 ## Moi
 
-- **Nom** :
-- **Groupe** :
+- **Nom** : Olivier CORRERO
+- **Groupe** : Gr C1
 - **URL du site** :
-- **URL Figma** :
+- **URL Figma** : https://www.figma.com/design/ecSinUoQdTnPsiRmMKBslF
 
 Les quatre champs sont obligatoires. Complète l’adresse de ton site dès ta première mise en ligne.
