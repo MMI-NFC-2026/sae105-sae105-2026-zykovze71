@@ -17,3 +17,5 @@ Fournies en JPEG, 1920 px au plus sur le plus grand côté. À toi de les expor
 | `fiche-1-galerie-2.jpg` | Fiche 1 · galerie | Photo de [Geoffrey Chevtchenko](https://unsplash.com/@geoffreychevt?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/a-group-of-people-hiking-xOerhxSjLrM?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-1.jpg` | Fiche 2 · galerie | Photo de [James Wheeler](https://unsplash.com/@souvenirpixels?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/low-angle-photography-of-snow-covered-forest-Ku4GVSM53ko?utm_source=sae105_kit&utm_medium=referral) |
 | `fiche-2-galerie-2.jpg` | Fiche 2 · galerie | Photo de [Jisu Han](https://unsplash.com/@makeitcount?utm_source=sae105_kit&utm_medium=referral) sur [Unsplash](https://unsplash.com/photos/white-bottle-and-mug-in-snowy-field-with-mountains-V4DEVYXwdYo?utm_source=sae105_kit&utm_medium=referral) |
+
+Les polices Chivo Mono et Public Sans sont distribuées sous la licence SIL Open Font License 1.1. Les fichiers de licence sont dans `media/police/`.

@@ -5,7 +5,7 @@
 
 - **Ton défi** : motifs et dégradés en CSS pur — fond quadrillé, titre en dégradé (repeating-linear-gradient, background-clip: text).
 - **Ta maquette** : https://www.figma.com/design/ecSinUoQdTnPsiRmMKBslF
-- **Dans ce dépôt** : `CONTENU.md` (les textes des sept pages), `medias/` (les photos), `CREDITS.md` (les crédits à reprendre dans les mentions légales).
+- **Dans ce dépôt** : `CONTENU.md` (les textes des sept pages), `media/` (photos, SVG et polices), `CREDITS.md` (les crédits à reprendre dans les mentions légales).
 <!-- kit:fin -->
 
 ## Moi

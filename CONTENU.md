@@ -2,7 +2,7 @@
 
 Tous les textes des sept pages, **exactement tels qu’ils sont dans ta maquette Figma** : copie-les sans les retaper, la typographie est déjà juste (apostrophes, espaces insécables avant « : », « ; », « ? »…).
 
-Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes les cartes de la liste, les options des filtres, et pour chaque photo le fichier de `medias/` et ce qu’elle montre (de quoi écrire son `alt`). Les crédits des photos sont dans `CREDITS.md`.
+Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes les cartes de la liste, les options des filtres, et pour chaque photo le fichier de `media/photo/` et ce qu’elle montre (de quoi écrire son `alt`). Les crédits des photos sont dans `CREDITS.md`.
 
 ## Les pages
 
@@ -39,7 +39,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Titre : Le Lomont à vos pieds, un dimanche sur deux.
 - Chapô : Des sorties encadrées pour tous les niveaux, du sentier facile au grand dénivelé. Venez marcher avec nous : la première sortie est offerte.
 - Bouton : Voir les prochaines sorties
-- Photo : `medias/accroche.jpg` — des randonneurs au sommet d’une crête, sous un ciel gris.
+- Photo : `media/photo/accroche.jpg` — des randonneurs au sommet d’une crête, sous un ciel gris.
 
 **La liste**
 - Titre : Les prochaines sorties
@@ -49,17 +49,17 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
     - Étiquette : Moyen
     - Ligne 1 : Dim. 7 mars · 9 h
     - Ligne 2 : 14 km · 520 m de dénivelé
-    - Photo : `medias/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
+    - Photo : `media/photo/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
   - **Raquettes au Ballon d’Alsace**
     - Étiquette : Moyen
     - Ligne 1 : Dim. 14 mars · 8 h 30
     - Ligne 2 : 9 km · 350 m de dénivelé
-    - Photo : `medias/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
+    - Photo : `media/photo/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
   - **Le tour des étangs**
     - Étiquette : Facile
     - Ligne 1 : Sam. 10 avr. · 14 h
     - Ligne 2 : 7 km · 80 m de dénivelé
-    - Photo : `medias/item-3-le-tour-des-etangs.jpg` — un étang bordé d’arbres au printemps
+    - Photo : `media/photo/item-3-le-tour-des-etangs.jpg` — un étang bordé d’arbres au printemps
 - Bouton : Toutes les sorties du printemps
 
 **Votre première sortie**
@@ -94,32 +94,32 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
   - Étiquette : Moyen
   - Ligne 1 : Dim. 7 mars · 9 h
   - Ligne 2 : 14 km · 520 m de dénivelé
-  - Photo : `medias/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
+  - Photo : `media/photo/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
 - **Raquettes au Ballon d’Alsace**
   - Étiquette : Moyen
   - Ligne 1 : Dim. 14 mars · 8 h 30
   - Ligne 2 : 9 km · 350 m de dénivelé
-  - Photo : `medias/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
+  - Photo : `media/photo/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
 - **Le tour des étangs**
   - Étiquette : Facile
   - Ligne 1 : Sam. 10 avr. · 14 h
   - Ligne 2 : 7 km · 80 m de dénivelé
-  - Photo : `medias/item-3-le-tour-des-etangs.jpg` — un étang bordé d’arbres au printemps
+  - Photo : `media/photo/item-3-le-tour-des-etangs.jpg` — un étang bordé d’arbres au printemps
 - **Le belvédère de la Roche**
   - Étiquette : Sportif
   - Ligne 1 : Dim. 25 avr. · 8 h
   - Ligne 2 : 19 km · 900 m de dénivelé
-  - Photo : `medias/item-4-le-belvedere-de-la-roche.jpg` — un randonneur au sommet d’un rocher
+  - Photo : `media/photo/item-4-le-belvedere-de-la-roche.jpg` — un randonneur au sommet d’un rocher
 - **Balade nocturne aux flambeaux**
   - Étiquette : Facile
   - Ligne 1 : Ven. 7 mai · 21 h
   - Ligne 2 : 5 km · 60 m de dénivelé
-  - Photo : `medias/item-5-balade-nocturne.jpg` — des lampes frontales dans une forêt, la nuit
+  - Photo : `media/photo/item-5-balade-nocturne.jpg` — des lampes frontales dans une forêt, la nuit
 - **Les gorges du Doubs**
   - Étiquette : Sportif
   - Ligne 1 : Dim. 23 mai · 8 h
   - Ligne 2 : 17 km · 750 m de dénivelé
-  - Photo : `medias/item-6-les-gorges-du-doubs.jpg` — une rivière encaissée entre des falaises
+  - Photo : `media/photo/item-6-les-gorges-du-doubs.jpg` — une rivière encaissée entre des falaises
 
 ## Fiche 1 — `cretes-du-lomont.html`
 
@@ -127,7 +127,7 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 - Étiquette : Moyen
 - Titre : Les crêtes du Lomont
 - Chapô : Une boucle sur la ligne de crête qui domine la vallée du Doubs, avec la vue sur les Alpes par temps clair. Un classique du club, magnifique au printemps, quand la forêt reverdit.
-- Photo : `medias/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
+- Photo : `media/photo/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
   - Légende : Sur la crête, à mi-parcours : la vallée du Doubs en contrebas.
 
 **Infos pratiques**
@@ -149,15 +149,15 @@ Ce fichier donne aussi ce que les wireframes ne montrent pas en entier : toutes 
 Chaussures de randonnée montantes, deux litres d’eau, un pique-nique, un coupe-vent et une couche chaude pour les pauses : en mars, la crête reste fraîche.
 
 **En images**
-- Photo : `medias/fiche-1-galerie-1.jpg` — un groupe de randonneurs sur un sentier forestier
-- Photo : `medias/fiche-1-galerie-2.jpg` — une pause pique-nique face à la vue
+- Photo : `media/photo/fiche-1-galerie-1.jpg` — un groupe de randonneurs sur un sentier forestier
+- Photo : `media/photo/fiche-1-galerie-2.jpg` — une pause pique-nique face à la vue
 
 **Une autre sortie ?**
 - **Raquettes au Ballon d’Alsace**
   - Étiquette : Moyen
   - Ligne 1 : Dim. 14 mars · 8 h 30
   - Ligne 2 : 9 km · 350 m de dénivelé
-  - Photo : `medias/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
+  - Photo : `media/photo/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
 
 ## Fiche 2 — `raquettes-ballon-alsace.html`
 
@@ -165,7 +165,7 @@ Chaussures de randonnée montantes, deux litres d’eau, un pique-nique, un coup
 - Étiquette : Moyen
 - Titre : Raquettes au Ballon d’Alsace
 - Chapô : La dernière sortie en raquettes de la saison, au départ du col, dans la forêt puis sur les sommets enneigés. Les raquettes sont prêtées par le club.
-- Photo : `medias/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
+- Photo : `media/photo/item-2-raquettes.jpg` — des randonneurs en raquettes dans la neige
   - Légende : Sur les hauteurs du Ballon, après la forêt.
 
 **Infos pratiques**
@@ -187,15 +187,15 @@ Chaussures de randonnée montantes, deux litres d’eau, un pique-nique, un coup
 Des chaussures de randonnée imperméables, des guêtres si vous en avez, des gants, un bonnet et une boisson chaude. Si la neige manque ou si la météo est mauvaise, la sortie est annulée : vous êtes prévenu la veille.
 
 **En images**
-- Photo : `medias/fiche-2-galerie-1.jpg` — des traces de raquettes dans une forêt enneigée
-- Photo : `medias/fiche-2-galerie-2.jpg` — un thermos et des gants posés sur la neige
+- Photo : `media/photo/fiche-2-galerie-1.jpg` — des traces de raquettes dans une forêt enneigée
+- Photo : `media/photo/fiche-2-galerie-2.jpg` — un thermos et des gants posés sur la neige
 
 **Une autre sortie ?**
 - **Les crêtes du Lomont**
   - Étiquette : Moyen
   - Ligne 1 : Dim. 7 mars · 9 h
   - Ligne 2 : 14 km · 520 m de dénivelé
-  - Photo : `medias/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
+  - Photo : `media/photo/item-1-les-cretes-du-lomont.jpg` — une crête boisée, vue sur une vallée
 
 ## Le club — `le-club.html`
 
