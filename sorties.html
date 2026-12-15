@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Consultez les six sorties de randonnée du printemps organisées par le club.">
+    <title>Les sorties du printemps — Les Semelles du Lomont</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <a href="#contenu">Aller au contenu</a>
+
+    <header>
+        <a href="index.html">Les Semelles du Lomont</a>
+        <nav aria-label="Navigation principale">
+            <ul>
+                <li><a href="sorties.html" aria-current="page">Les sorties</a></li>
+                <li><a href="le-club.html">Le club</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <main id="contenu">
+        <nav aria-label="Fil d’Ariane">
+            <ol>
+                <li><a href="index.html">Accueil</a></li>
+                <li aria-current="page">Les sorties</li>
+            </ol>
+        </nav>
+
+        <h1>Les sorties du printemps</h1>
+        <p>Rendez-vous sur le parking de la Maison des associations, sauf mention contraire. Covoiturage organisé au départ.</p>
+
+        <form action="sorties.html" method="get">
+            <fieldset>
+                <legend>Filtrer les sorties</legend>
+                <p>
+                    <label for="niveau">Niveau</label>
+                    <select id="niveau" name="niveau">
+                        <option value="">Tous</option>
+                        <option value="facile">Facile</option>
+                        <option value="moyen">Moyen</option>
+                        <option value="sportif">Sportif</option>
+                    </select>
+                </p>
+                <p>
+                    <label for="mois">Mois</label>
+                    <select id="mois" name="mois">
+                        <option value="">Tous les mois</option>
+                        <option value="mars">Mars 2027</option>
+                        <option value="avril">Avril 2027</option>
+                        <option value="mai">Mai 2027</option>
+                    </select>
+                </p>
+                <button type="submit">Filtrer</button>
+            </fieldset>
+        </form>
+
+        <p>6 sorties ce printemps</p>
+        <ul>
+            <li>
+                <article>
+                    <img src="media/photo/item-1-les-cretes-du-lomont.jpg" alt="Des randonneurs sur une crête boisée avec vue sur la vallée">
+                    <p>Moyen</p>
+                    <h2><a href="cretes-du-lomont.html">Les crêtes du Lomont</a></h2>
+                    <p>Dim. 7 mars · 9 h</p>
+                    <p>14 km · 520 m de dénivelé</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="media/photo/item-2-raquettes.jpg" alt="Des randonneurs en raquettes dans la neige">
+                    <p>Moyen</p>
+                    <h2><a href="raquettes-ballon-alsace.html">Raquettes au Ballon d’Alsace</a></h2>
+                    <p>Dim. 14 mars · 8 h 30</p>
+                    <p>9 km · 350 m de dénivelé</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="media/photo/item-3-le-tour-des-etangs.jpg" alt="Un étang bordé d’arbres au printemps">
+                    <p>Facile</p>
+                    <h2>Le tour des étangs</h2>
+                    <p>Sam. 10 avr. · 14 h</p>
+                    <p>7 km · 80 m de dénivelé</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="media/photo/item-4-le-belvedere-de-la-roche.jpg" alt="Un randonneur au sommet d’un rocher">
+                    <p>Sportif</p>
+                    <h2>Le belvédère de la Roche</h2>
+                    <p>Dim. 25 avr. · 8 h</p>
+                    <p>19 km · 900 m de dénivelé</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="media/photo/item-5-balade-nocturne.jpg" alt="Des randonneurs éclairés par leurs lampes frontales dans la nuit">
+                    <p>Facile</p>
+                    <h2>Balade nocturne aux flambeaux</h2>
+                    <p>Ven. 7 mai · 21 h</p>
+                    <p>5 km · 60 m de dénivelé</p>
+                </article>
+            </li>
+            <li>
+                <article>
+                    <img src="media/photo/item-6-les-gorges-du-doubs.jpg" alt="Une rivière encaissée entre des falaises">
+                    <p>Sportif</p>
+                    <h2>Les gorges du Doubs</h2>
+                    <p>Dim. 23 mai · 8 h</p>
+                    <p>17 km · 750 m de dénivelé</p>
+                </article>
+            </li>
+        </ul>
+    </main>
+
+    <footer>
+        <h2>Les Semelles du Lomont</h2>
+        <p>Club de randonnée</p>
+        <address>
+            Maison des associations, 12 rue des Forges, 25150 Pont-de-Roide-Vermondans<br>
+            Permanence le vendredi, 18 h – 20 h<br>
+            Courriel : <a href="mailto:contact@semelles-lomont.fr">contact@semelles-lomont.fr</a><br>
+            Téléphone : <a href="tel:+33353010044">03 53 01 00 44</a>
+        </address>
+        <nav aria-label="Navigation de pied de page">
+            <ul>
+                <li><a href="sorties.html">Les sorties</a></li>
+                <li><a href="le-club.html">Le club</a></li>
+                <li><a href="contact.html">Contact et adhésion</a></li>
+                <li><a href="mentions-legales.html">Mentions légales</a></li>
+            </ul>
+        </nav>
+        <p>© 2027 Les Semelles du Lomont — association loi 1901</p>
+    </footer>
+</body>
+</html>
